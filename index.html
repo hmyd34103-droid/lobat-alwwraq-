@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>لعبة الورق</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="app"><header><div class="logo">♠ ♥ ♦ ♣</div><h1>لعبة الورق</h1><p>غرف خاصة للأصدقاء</p></header>
+<section id="entry" class="panel"><label>اسمك</label><input id="name" maxlength="20" placeholder="اكتب اسمك">
+<div class="actions"><button id="create">إنشاء غرفة</button></div><div class="join"><input id="code" maxlength="5" placeholder="رمز الغرفة"><button id="join">انضمام</button></div>
+<label>نوع الجولة</label><select id="mode"><option value="normal">عادية — نزول 51</option><option value="evil">خبيثة — نزول 71</option></select></section>
+<section id="room" class="hidden">
+<div class="roombar panel"><div>رمز الغرفة: <strong id="roomCode"></strong> <button id="copy">نسخ</button></div><span id="status"></span></div>
+<div class="panel"><h2>اللاعبون</h2><div id="players"></div><div id="teams" class="hidden"><p>اختار فريقك:</p><button data-team="A">الفريق A</button><button data-team="B">الفريق B</button></div><button id="start">ابدأ المباراة (لصاحب الغرفة)</button></div>
+<div id="game" class="hidden">
+<div class="panel board"><div><b>السحب المغلق</b><button id="drawDeck">اسحب</button><small id="drawCount"></small></div><div><b>آخر ورقة مرمية</b><div id="topDiscard"></div><button id="drawDiscard">خذ المرمية</button></div></div>
+<div class="panel"><h2>الطاولة</h2><div id="table"></div></div>
+<div class="panel"><h2>أوراقك</h2><p>اختار أوراقاً ثم اضغط نزول. أو اختار ورقة واحدة واضغط رمي.</p><div id="hand" class="hand"></div><div class="actions"><button id="meld">نزّل المحدد</button><button id="discard">ارمِ المحدد</button></div></div>
+</div>
+<div class="panel"><h2>المحادثة</h2><div id="messages" class="messages"></div><div class="join"><input id="chatInput" placeholder="اكتب رسالة"><button id="send">إرسال</button></div></div>
+</section><p id="notice" class="notice"></p></main><script src="/socket.io/socket.io.js"></script><script src="client.js"></script></body></html>
