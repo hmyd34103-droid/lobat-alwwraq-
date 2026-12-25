@@ -1,0 +1,9 @@
+{
+  "name": "lobat-alwraq",
+  "version": "0.3.0",
+  "private": true,
+  "description": "لعبة الورق - غرف خاصة للأصدقاء",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2", "socket.io": "^4.8.1"}
+}
